@@ -1,0 +1,1 @@
+ALTER TABLE `content_operations` RENAME COLUMN `morningVideoRequired` TO `videoRequiredEveryWindow`;

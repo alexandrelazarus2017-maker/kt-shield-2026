@@ -1,0 +1,122 @@
+{
+  "project_info": {
+    "title": "KT-Shield 2026",
+    "created": 1786873801.3,
+    "last_updated": 1786874507.468,
+    "total_slides": 10
+  },
+  "slides": [
+    {
+      "id": "cover",
+      "state": "edited",
+      "pageNum": 1
+    },
+    {
+      "id": "architecture",
+      "state": "edited",
+      "pageNum": 2
+    },
+    {
+      "id": "toolmap",
+      "state": "edited",
+      "pageNum": 3
+    },
+    {
+      "id": "risk",
+      "state": "edited",
+      "pageNum": 4
+    },
+    {
+      "id": "payments",
+      "state": "edited",
+      "pageNum": 5
+    },
+    {
+      "id": "commercial",
+      "state": "edited",
+      "pageNum": 6
+    },
+    {
+      "id": "integrations",
+      "state": "edited",
+      "pageNum": 7
+    },
+    {
+      "id": "governance",
+      "state": "edited",
+      "pageNum": 8
+    },
+    {
+      "id": "ai_layers",
+      "state": "edited",
+      "pageNum": 9
+    },
+    {
+      "id": "status",
+      "state": "edited",
+      "pageNum": 10
+    }
+  ],
+  "outline": [
+    {
+      "id": "cover",
+      "title": "KT-Shield 2026",
+      "summary": "Resumo executivo da plataforma antifraude da KingsTech; identidade Sentinel Atelier Gold on Black e enquadramento de piloto técnico.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "architecture",
+      "title": "Segurança orientada por evidências",
+      "summary": "Posicionamento do produto como sistema de apoio à decisão, prevenção e gestão de risco, sem acusações automáticas.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "toolmap",
+      "title": "23 ferramentas formam um sistema modular",
+      "summary": "Mapa executivo das 23 ferramentas agrupadas em risco, pagamentos, comercial, integrações, governança e aplicativos móveis.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "risk",
+      "title": "Risco e prevenção começam com contexto",
+      "summary": "Contexto transacional, anomalias e classificação de risco como sinais explicáveis para revisão humana.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "payments",
+      "title": "Pagamentos e chargeback precisam de fonte oficial",
+      "summary": "Verificação de pagamento, gestão de chargeback, assinaturas, webhook seguro e idempotência.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "commercial",
+      "title": "A contratação permanece sob controle",
+      "summary": "Promoção, Teste de Stress de duas horas, contratação assistida e cadastro/aceite/consentimentos.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "integrations",
+      "title": "Integrações ampliam alcance sem ampliar risco",
+      "summary": "Mercado Livre, Meta/WhatsApp, KYC, histórico pseudonimizado e cooperação institucional futura com limites explícitos.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "governance",
+      "title": "Governança fecha o ciclo operacional",
+      "summary": "Control Plane, Secure Showcase, privacidade, consentimentos e auditoria de segurança.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "ai_layers",
+      "title": "Três camadas de IA trabalham como piloto comparativo",
+      "summary": "Threat Collector, Deterministic Analyst e LLM Analyst, com divergência orientando revisão humana.",
+      "image_plan": "Use a suitable image if needed"
+    },
+    {
+      "id": "status",
+      "title": "Estado atual: piloto e contratação assistida",
+      "summary": "Resumo de maturidade, gates jurídicos/financeiros/provedor e mensagem executiva de posicionamento.",
+      "image_plan": "Use a suitable image if needed"
+    }
+  ]
+}

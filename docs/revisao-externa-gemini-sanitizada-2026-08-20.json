@@ -1,0 +1,28 @@
+{
+  "ordem_recomendada": [
+    "Obter a fonte de ambiente de teste autorizada para validar o retorno real do Teste de Stress em até duas horas.",
+    "Aguardar a confirmação de segurança da conta de desenvolvedor pelo titular para o webhook de mensagens.",
+    "Provisionar o domínio pretendido como pré-requisito para futuras migrações de integrações externas.",
+    "Configurar credencial SMTP válida no console privado sem autorizar o envio efetivo de e-mails.",
+    "Manter o ciclo público de inteligência restrito a análises A/B isoladas e fontes permitidas."
+  ],
+  "bloqueios_a_preservar": [
+    "Lançamento comercial bloqueado até validações técnicas e confirmação humana explícita.",
+    "Webhook de mensagens bloqueado pendente de confirmação do titular.",
+    "Migração de integrações externas bloqueada até o provisionamento do domínio.",
+    "Retenção total de conteúdo, ativos, publicação externa, pacotes, URLs, preços e cobranças.",
+    "Proibição de processamento de dados de clientes, criação de conteúdo ou decisões automáticas."
+  ],
+  "riscos_de_sequenciamento": [
+    "Migrar integrações externas antes do provisionamento do domínio pretendido.",
+    "Tentar liberar o webhook de mensagens sem a confirmação de segurança realizada pelo titular da conta.",
+    "Interpretar a configuração de credencial SMTP como autorização para envio imediato de e-mails.",
+    "Avançar para etapas comerciais sem a validação final do retorno real do Teste de Stress."
+  ],
+  "criterio_de_saida": [
+    "Validação do retorno real do Teste de Stress em até duas horas via fonte de teste autorizada.",
+    "Confirmação de segurança da conta de desenvolvedor efetuada pelo titular.",
+    "Provisionamento concluído do domínio pretendido.",
+    "Confirmação humana explícita e conclusão de todas as validações técnicas pendentes."
+  ]
+}

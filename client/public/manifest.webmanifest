@@ -1,0 +1,30 @@
+{
+  "name": "KingsTech — KT-Shield 2026",
+  "short_name": "KT-Shield",
+  "description": "Experiência web responsiva do KT-Shield 2026 para avaliação controlada e console proprietário segregado.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b0d10",
+  "theme_color": "#0b0d10",
+  "icons": [
+    {
+      "src": "/manus-storage/kingstech-logo-clean_2b59c6b8.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Minha avaliação",
+      "short_name": "Avaliação",
+      "url": "/minha-avaliacao"
+    },
+    {
+      "name": "Console do proprietário",
+      "short_name": "Proprietário",
+      "url": "/control-plane/content-hub"
+    }
+  ]
+}

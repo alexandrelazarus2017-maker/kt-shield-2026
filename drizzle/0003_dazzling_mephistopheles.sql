@@ -1,0 +1,1 @@
+ALTER TABLE `showcase_listing_metrics` ADD CONSTRAINT `showcase_listing_metrics_listing_day_unique` UNIQUE(`listingId`,`dayKey`);

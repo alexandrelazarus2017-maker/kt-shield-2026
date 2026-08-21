@@ -1,0 +1,1 @@
+ALTER TABLE `subscription_checkout_intents` ADD `providerCheckoutUrl` text;

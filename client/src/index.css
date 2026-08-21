@@ -1,0 +1,85 @@
+/* Sentinel Atelier: graphite protection, cyan precision, amber action. Global visual language for the KingsTech landing page. */
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --radius-sm: 0.2rem;
+  --radius-md: 0.4rem;
+  --radius-lg: 0.7rem;
+}
+
+:root {
+  --background: #0b0d10;
+  --foreground: #f4f1e9;
+  --card: #12161b;
+  --card-foreground: #f4f1e9;
+  --border: rgba(196, 218, 224, 0.14);
+  --primary: #f4b942;
+  --primary-foreground: #15110a;
+  --muted: #9aa5a9;
+  --muted-foreground: #829096;
+  --accent: #5cd7df;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+button, a { -webkit-tap-highlight-color: transparent; }
+button:active, a[role="button"]:active { transform: scale(0.97); }
+
+::selection { background: rgba(244, 185, 66, 0.28); color: #fff; }
+
+@layer components {
+  .site-shell { min-height: 100vh; overflow: hidden; background: #0b0d10; }
+  .site-container { width: min(1180px, calc(100% - 64px)); margin-inline: auto; }
+  .display { font-family: var(--font-display); letter-spacing: -0.055em; }
+  .eyebrow { color: var(--accent); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; }
+  .grain { position: relative; }
+  .grain::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .035; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.45'/%3E%3C/svg%3E"); mix-blend-mode: screen; }
+  .signal-line { width: 1px; background: linear-gradient(to bottom, var(--primary), rgba(244,185,66,0)); }
+  .brand-lockup { display: inline-flex; align-items: center; gap: .72rem; }
+  .brand-wordmark { font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; letter-spacing: -.04em; }
+  .brand-wordmark small { display: block; margin-top: .12rem; color: var(--muted-foreground); font-family: var(--font-body); font-size: .46rem; font-weight: 700; letter-spacing: .2em; line-height: 1; }
+  .evidence-rule { border-top: 1px solid rgba(92,215,223,.22); position: relative; }
+  .evidence-rule::before { content: ""; position: absolute; left: 0; top: -1px; width: 38px; height: 1px; background: var(--primary); }
+  .glass-card { background: linear-gradient(145deg, rgba(25, 31, 36, .84), rgba(12, 16, 20, .72)); border: 1px solid var(--border); box-shadow: 0 24px 70px rgba(0,0,0,.22); }
+  .field { width: 100%; border: 1px solid rgba(255,255,255,.15); border-radius: .125rem; background: rgba(0,0,0,.2); padding: .55rem .75rem; color: #fff; font-size: .875rem; font-weight: 400; outline: none; }
+  .field:focus { border-color: var(--accent); box-shadow: 0 0 0 2px rgba(92,215,223,.16); }
+  .field::placeholder { color: #829096; }
+  .cyan-grid { background-image: linear-gradient(rgba(92,215,223,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(92,215,223,.06) 1px, transparent 1px); background-size: 42px 42px; }
+  .hover-lift { transition: transform 220ms cubic-bezier(.23,1,.32,1), border-color 220ms ease, background 220ms ease; }
+  .hover-lift:hover { transform: translateY(-5px); border-color: rgba(92,215,223,.42); background: linear-gradient(145deg, rgba(30,42,45,.9), rgba(13,18,21,.82)); }
+}
+
+@media (max-width: 720px) {
+  .site-container { width: min(100% - 32px, 560px); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal { animation: reveal .7s cubic-bezier(.23,1,.32,1) both; }
+  .delay-1 { animation-delay: 90ms; }
+  .delay-2 { animation-delay: 180ms; }
+  .delay-3 { animation-delay: 270ms; }
+  @keyframes reveal { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+}

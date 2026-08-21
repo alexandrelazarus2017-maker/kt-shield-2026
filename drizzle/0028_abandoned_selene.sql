@@ -1,0 +1,2 @@
+ALTER TABLE `content_package_assets` ADD `hasNarration` boolean DEFAULT false NOT NULL;--> statement-breakpoint
+ALTER TABLE `content_package_assets` ADD `isInteractiveEducational` boolean DEFAULT false NOT NULL;

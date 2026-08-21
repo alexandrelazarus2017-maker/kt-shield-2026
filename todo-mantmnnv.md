@@ -1,0 +1,268 @@
+# Project TODO
+
+- [x] Cancelar a restauração ao checkpoint 1836f150 por nova orientação do proprietário e preservar o estado atual.
+
+- [x] Auditar a implementação atual do KT-Shield, incluindo rotas, banco de dados, interface e integrações configuradas.
+- [x] Confirmar que todas as chamadas de pagamento em produção dependem de confirmação segura por webhook e não ativam acesso antecipadamente.
+- [x] Corrigir erros de execução, tipos e fluxos críticos identificados na auditoria.
+- [x] Substituir a interceptação imperativa do botão de contratação por um fluxo React nativo, com bloqueio de checkout externo e retorno de erro acessível.
+- [x] Exibir e-mail e endereço comerciais diretamente em JSX nativo na área de contatos, sem depender de manipulação imperativa do DOM.
+- [x] Cobrir os fluxos corrigidos com testes Vitest automatizados.
+- [x] Corrigir a configuração Vitest para incluir testes TSX de páginas e reexecutar a cobertura protegida antes de concluir a otimização de bundle.
+- [x] Validar o build, a checagem de tipos, os testes e as telas principais em visualização responsiva.
+- [ ] Executar auditoria somente leitura das dependências de produção e registrar riscos conhecidos sem atualizar pacotes automaticamente; primeira tentativa interrompida por ausência de resposta do serviço de auditoria, sem arquivo parcial ou alteração de pacote.
+- [x] Atualizar a documentação operacional de ativação com requisitos, limites e pendências externas remanescentes.
+- [x] Salvar um checkpoint publicado da versão validada.
+- [x] Revisar os requisitos de credenciais e os controles atuais do Mercado Pago para ativação comercial.
+- [x] Confirmar que o token, a chave pública e o segredo de webhook do Mercado Pago já estão configurados de forma segura no ambiente.
+- [x] Validar a presença, o formato e a conectividade somente leitura das credenciais sem criar cobranças, assinaturas ou clientes reais.
+- [ ] Obter confirmação explícita antes de habilitar processamento comercial e endpoints de pagamento em produção.
+- [ ] Executar validação controlada após a ativação e salvar o checkpoint publicado correspondente.
+- [x] Registrar que as credenciais reais do Mercado Pago foram identificadas no ambiente e manter a contratação em modo assistido até a aprovação externa.
+- [x] Registrar que a orientação de criação ou obtenção de credenciais Mercado Pago não foi necessária, pois a integração existente já foi identificada e validada sem expor segredos.
+- [x] Confirmar quais credenciais e URLs estão disponíveis na integração Mercado Pago existente antes de configurar o ambiente seguro.
+- [x] Contornar a inspeção de navegador do Mercado Pago por validação segura de ambiente e conectividade somente leitura, sem criar ou alterar cobranças.
+- [x] Preservar a regra de não solicitar novo login nem abrir fluxo paralelo para a conta Mercado Pago existente.
+- [x] Verificar que nenhum pagamento, assinatura ou cliente foi criado durante a preparação da integração Mercado Pago.
+- [x] Auditar a integração Meta para recebimento de perguntas e respostas antes de liberar cobranças reais.
+- [ ] Confirmar webhook, credenciais e recebimento de eventos Meta em modo não processante.
+- [x] Validar o callback Meta no domínio publicado com desafio seguro, sem expor token nem registrar mensagens.
+- [ ] Alterar o domínio público para kingstech-ktshield.manus.space, refletindo a empresa KingsTech e o produto KT-Shield 2026.
+- [ ] Atualizar a URL de callback Meta na documentação para kingstech-ktshield.manus.space e revalidar o desafio publicado.
+- [x] Mapear referências de domínio usadas por Meta, Mercado Pago e redes sociais antes da migração de URL.
+- [ ] Atualizar e validar o callback Meta para kingstech-ktshield.manus.space após o novo domínio estar publicado.
+- [ ] Atualizar e validar URLs de retorno e webhook do Mercado Pago após o novo domínio estar publicado.
+- [x] Preparar as referências atualizadas de URL para biografias e links das redes sociais KingsTech.
+- [ ] Obter confirmação antes de alterar perfis públicos ou publicar mudanças nas redes sociais.
+- [ ] Aplicar a autorização do responsável para migrar o domínio e os callbacks, preservando o endereço atual até o novo domínio ser validado.
+- [ ] Atualizar as configurações externas Meta e Mercado Pago após a validação do novo domínio publicado.
+- [ ] Executar diretamente a migração autorizada do domínio e registrar as validações de continuidade dos callbacks.
+- [ ] Aguardar o provisionamento de kingstech-ktshield.manus.space no gerenciamento do projeto antes de alterar Meta, Mercado Pago ou links públicos.
+- [x] Confirmar visualmente que kingstech-ktshield.manus.space ainda retorna HTTP 404 e preservar o domínio atual para continuidade operacional.
+- [x] Manter a migração para kingstech-ktshield.manus.space em espera até retorno da plataforma ou futura decisão sobre domínio próprio, sem alterar integrações externas.
+- [x] Consolidar as pendências internas e externas de lançamento em um plano verificável, preservando bloqueios de cobrança, domínio e publicação até as confirmações exigidas.
+- [x] Bloquear tecnicamente o lançamento comercial do KT-Shield 2026 até que coleta pública, análises A/B, execução editorial isolada e ciclo verificável de evidências do teste estejam explicitamente validados; os quatro gates permanecem desabilitados.
+- [ ] Implementar o retorno verificável do teste de estresse gratuito em até duas horas, com coleta autorizada, análise explicável, alerta seguro e relatório ao cliente.
+- [x] Listar os requisitos pendentes e iniciar a automação do coletor público, análise A, análise B e execução editorial isolada, mantendo evidências externas separadas de sinais de clientes; a validação produtiva continua bloqueada por evidência autorizada e ciclo auditado.
+- [x] Implementar o ciclo autenticado de coleta pública, análises A/B e persistência operacional isolada, sem gerar brief editorial, pacote, publicação ou acesso a contas externas; a ativação cron permanece desabilitada até vínculo explícito da tarefa.
+- [ ] Aguardar alteração do estado HTTP 404 para um domínio publicado antes de prosseguir com Meta, Mercado Pago e links públicos.
+- [ ] Retomar a migração coordenada imediatamente quando o provisionamento externo do domínio for concluído.
+- [x] Definir a narrativa institucional de um carrossel KingsTech / KT-Shield 2026 sem URLs ou chamadas de pagamento.
+- [x] Criar cinco imagens coerentes para o carrossel institucional autorizado.
+- [x] Preparar legenda, texto alternativo e hashtags sem URL para o carrossel.
+- [x] Validar e publicar o carrossel institucional autorizado no Instagram.
+- [x] Registrar o permalink e o status da publicação diária para acompanhamento.
+- [x] Configurar rotina diária de análise e preparação de divulgação KingsTech sem publicação automática.
+- [x] Documentar o escopo, os limites e o resultado esperado da rotina diária de preparação.
+- [x] Registrar a linha de base real de desempenho do carrossel institucional publicado no Instagram.
+- [x] Carregar sob demanda as rotas secundárias para reduzir o pacote inicial do site público.
+- [x] Cobrir a estrutura de rotas com teste de carregamento das páginas secundárias.
+- [x] Validar testes, tipos, build e redução do pacote inicial após a otimização.
+- [x] Isolar os carregadores das rotas secundárias para preservar a atualização rápida no desenvolvimento.
+- [x] Revalidar rotas, testes, tipos e build após o refinamento de atualização rápida.
+- [x] Localizar e ajustar textos residuais em inglês na experiência pública do KT-Shield.
+- [x] Cobrir a localização da página inicial com teste automatizado.
+- [x] Validar interface, tipos, testes e build após a localização pontual.
+- [x] Reduzir com segurança o alerta de chunk inicial do build, preservando rotas e comportamentos existentes.
+- [x] Reexecutar e registrar os testes de carregamento das rotas secundárias após a nova estratégia de divisão de bundle.
+- [x] Validar as rotas lazy-loaded principais após a divisão de bundle antes de concluir a otimização de chunk.
+- [x] Revalidar explicitamente os comportamentos essenciais das rotas lazy-loaded protegidas Showcase e Central de Conteúdos após a divisão de bundle.
+- [x] Concluir a otimização de chunk somente após comprovar o comportamento das áreas protegidas afetadas pela divisão de bundle.
+- [ ] Verificar a página empresarial conectada e a permissão de publicação no Facebook.
+- [x] Preparar o carrossel institucional KingsTech / KT-Shield 2026 sem URLs para a página empresarial no Facebook.
+- [ ] Publicar o carrossel de cinco imagens autorizado no Facebook.
+- [ ] Registrar o permalink e o status da publicação empresarial no Facebook.
+- [x] Remover referências rígidas ao domínio atual nos testes de retorno Mercado Pago para manter a migração de domínio independente do código.
+- [x] Restaurar a importação explícita do Vitest no teste de assinatura Mercado Pago e validar a suíte corrigida.
+- [x] Tornar metadados e testes restantes independentes do domínio atual para concluir a preparação técnica da migração.
+- [x] Centralizar a origem pública do site em configuração de ambiente para atualizar SEO sem modificar código a cada mudança de domínio.
+- [x] Atualizar o teste reversível de pré-aprovação Mercado Pago e repetir a auditoria de referências rígidas ao domínio atual.
+- [x] Manter a ativação comercial Mercado Pago bloqueada até a validação Meta e confirmação explícita posterior.
+- [x] Preservar e validar o corpo bruto do webhook Meta para que a assinatura SHA-256 corresponda exatamente ao payload recebido.
+- [x] Modelar mensagens Meta com mínimo de dados, deduplicação e estado operacional para caixa de entrada assistida.
+- [x] Persistir perguntas e respostas recebidas pelo webhook Meta somente após assinatura válida e gates de processamento apropriados.
+- [x] Separar a persistência controlada de mensagens Meta do gate global de cobrança para permitir validar perguntas e respostas antes do lançamento comercial.
+- [x] Criar rotas administrativas protegidas para consultar e gerenciar a caixa de entrada Meta sem envio automático de mensagens.
+- [x] Construir uma área administrativa responsiva para leitura e tratamento assistido das mensagens Meta.
+- [x] Validar migrations, testes, tipos e interface da caixa de entrada antes de habilitar cobranças reais.
+- [x] Documentar o checklist de confirmação do webhook Meta no painel externo e manter cobranças bloqueadas até o evento real.
+- [x] Publicar a versão preparada da caixa de entrada Meta após validação final contínua.
+- [x] Verificar a caixa de entrada Meta em busca de um evento real de teste recebido após a configuração do webhook.
+- [x] Consultar agregados de eventos e mensagens Meta sem expor conteúdo, identificadores ou dados pessoais.
+- [x] Usar análise externa sanitizada do Gemini para revisar a ordem segura das frentes autorizadas, sem enviar segredos, dados de clientes, ativos internos ou instruções de publicação.
+- [x] Registrar a indisponibilidade temporária da revisão Gemini e preservar os controles internos como referência operacional.
+- [ ] Retomar a publicação autorizada do carrossel na página empresarial do Facebook pela sessão já autenticada.
+- [ ] Revalidar o domínio pretendido e somente então migrar configurações externas autorizadas.
+- [ ] Preparar o disparo de evento Meta real e verificar seu recebimento na caixa de entrada.
+- [ ] Manter cobranças reais bloqueadas até o evento Meta real e uma confirmação comercial explícita posterior.
+- [x] Redigir e registrar cinco legendas de impacto, uma para cada criativo da KingsTech.
+- [ ] Preservar o rascunho do carrossel e preparar cinco posts individuais no Facebook, na ordem 1 a 5.
+- [ ] Publicar os cinco criativos como posts individuais sequenciais, sem URL, preços ou pagamentos.
+- [ ] Registrar os cinco permalinks e o status da sequência de posts no Facebook.
+- [x] Documentar a política de quatro publicações diárias, pacotes de três imagens e vídeo na janela da manhã.
+- [x] Registrar a autorização geral para publicação institucional nas redes sociais conectadas.
+- [x] Mapear os canais conectados e as capacidades de publicação de Facebook, Instagram, TikTok, Kwai e outros perfis disponíveis.
+- [x] Definir, com escolha do responsável, a forma de execução recorrente das quatro publicações diárias.
+- [x] Definir o modelo de dados da central de conteúdos, pacotes de mídia, estados de publicação e canais.
+- [x] Implementar a central administrativa de conteúdos com acesso protegido e histórico operacional.
+- [x] Validar a central com testes, tipos e build de produção; a captura visual autenticada permanece dependente da sessão administrativa.
+- [x] Adicionar formulário protegido para criar pacotes com três imagens e vídeo obrigatório na janela da manhã.
+- [x] Adicionar ações administrativas para atualizar o estado de pacotes e entregas por canal.
+- [x] Validar a central autenticada com fluxo integrado de criação, aprovação, recusa e leitura atualizada de estados, coberto por caller protegido e testes de maior fidelidade; a rotina editorial permanece em retenção.
+- [x] Permitir a gestão de todos os estados operacionais relevantes de pacotes e entregas na central.
+- [x] Exibir confirmação ou erro visível após ações administrativas da central de conteúdos.
+- [x] Atualizar a rotina recorrente para quatro janelas diárias com ações registradas por canal.
+- [ ] Implementar um fluxo verificável para criar ou atualizar registros da central por canal a cada janela, suspenso enquanto a orientação vigente impedir criação de pacote e anexação de mídia.
+- [x] Persistir o identificador do job recorrente na configuração da operação e autenticar a execução por esse vínculo.
+- [x] Vincular a tarefa agente multicanal ativa ao endpoint autenticado de retorno da central.
+- [ ] Permitir que a tarefa agente registre pacote, mídias e entregas validadas após cada execução, suspenso enquanto a orientação vigente impedir criação de pacote e anexação de mídia.
+- [x] Alinhar o handler legado de rascunho à operação multicanal da central de conteúdos.
+- [ ] Executar uma validação controlada da rotina, confirmando o registro de pacote e estado por canal, suspensa enquanto a orientação vigente impedir criação de pacote e anexação de mídia.
+- [ ] Executar a próxima janela da tarefa agente vinculada e confirmar no banco a criação ou atualização de pacote, ativos e entregas por canal pelo task UID ativo, suspensa enquanto a orientação vigente impedir criação de pacote e anexação de mídia.
+- [ ] Registrar a evidência da execução pós-vinculação, incluindo estado da rotina e linhas correspondentes na central, antes de concluir o fluxo por janela, suspensa enquanto a orientação vigente impedir criação de pacote e anexação de mídia.
+- [x] Reforçar a instrução da sessão editorial isolada com callbacks autenticados explícitos e registro de erro, sem alterar a política de publicação.
+- [x] Registrar o primeiro pacote noturno real com três imagens e estados iniciais por canal na central.
+- [x] Publicar o pacote noturno no Instagram quando os três ativos reais estiverem disponíveis, sem URL, preço ou pagamento.
+- [x] Avaliar as recomendações do documento recebido sobre alcance orgânico, Reels e engajamento da KingsTech.
+- [x] Incorporar somente as recomendações compatíveis à política editorial, sem URLs, preços, pagamentos ou promessas comerciais.
+- [x] Preparar dois roteiros semanais de Reels institucionais curtos para o KT-Shield 2026.
+- [x] Atualizar a regra de pacote para exigir três imagens e um vídeo curto em todas as janelas diárias.
+- [x] Ajustar a validação compartilhada, os contratos e os testes para vídeo obrigatório em qualquer horário.
+- [x] Atualizar a política editorial e a rotina multicanal para quatro vídeos curtos institucionais por dia.
+- [x] Pausar a rotina multicanal recorrente por solicitação do responsável, sem alterar histórico ou integrações.
+- [x] Registrar a pausa operacional e a exigência de autorização explícita para retomada.
+- [x] Cancelar qualquer acompanhamento de espera associado à rotina multicanal pausada.
+- [x] Documentar que a rotina opera por disparos pontuais, não por espera contínua em segundo plano.
+- [x] Avaliar a separação da divulgação multicanal em execução especializada, sem alterar a configuração atual.
+- [x] Comparar isolamento, persistência, publicação e custos antes de recomendar qualquer realocação de rotina.
+- [x] Avaliar a coleta de sinais de fraude em ciclos regulares, sem espera contínua e sem ativação automática de medidas externas.
+- [x] Validar tecnicamente as duas integrações de análise antes de pressupor debate automatizado de casos.
+- [x] Comparar coleta horária, coleta em quatro ciclos e coleta leve com análise apenas de evidências novas.
+- [x] Avaliar uma execução editorial isolada como quarto papel, com permissões mínimas e sem acesso a dados de fraude ou pagamentos.
+- [x] Definir indicadores de risco explicáveis e decisão final do cliente como requisito invariável da arquitetura de análise.
+- [x] Comparar integração externa dedicada e execução especializada com permissões separadas para a divulgação multicanal.
+- [x] Projetar o brief editorial desidentificado que pode ser encaminhado das análises de risco à divulgação.
+- [x] Definir limites para dramatizações ficcionais, prevenindo relatos falsos de clientes, exposição de dados e afirmações não verificadas.
+- [x] Avaliar o fluxo de aprovação educacional antes de qualquer uso público de padrões de fraude em conteúdo institucional.
+- [x] Definir a separação entre registro de risco restrito e brief editorial sanitizado para proteger método, dados e reputação.
+- [x] Avaliar quais campos criativos podem chegar à execução editorial sem revelar sinais, limiares, fontes ou regras internas.
+- [x] Confirmar que a referência válida é KT-Shield 2026; KT-Shield 2027 não representa mudança de marca autorizada.
+- [x] Definir limites de dramatização fictícia que valorizem o KT-Shield sem relatos falsos, promessas de prevenção ou garantias de resultado.
+- [x] Confirmar que CateShield 2026 não substitui a denominação oficial KT-Shield 2026.
+- [x] Definir narrativa educativa fictícia exclusivamente para e-commerce, preservando o escudo tecnológico e evitando metáforas ou cenários fora do nicho.
+- [x] Avaliar um painel pessoal de aprovação de publicações para Android e computador, sem iniciar desenvolvimento.
+- [x] Comparar autenticação forte, revogação de dispositivo, prévia temporária e aprovação por token de curta duração.
+- [x] Definir o fluxo de aprovação ou recusa de pacote sem manter uma execução editorial aguardando em segundo plano.
+- [x] Avaliar dois produtos segregados: console privado do proprietário e aplicativo separado para alertas de clientes.
+- [x] Definir ausência de cadastro público, identidade proprietária pré-provisionada, revogação de dispositivo e segregação de credenciais.
+- [x] Mapear comandos permitidos ao console do proprietário sem expor chaves de API a celular, computador ou cliente.
+- [x] Avaliar recuperação multifator para perda, troca ou esquecimento de acesso ao console do proprietário.
+- [x] Comparar dispositivo vinculado, chave física, códigos de recuperação offline e e-mail como fatores complementares.
+- [x] Definir bloqueio temporário de ações sensíveis e revogação de dispositivo durante recuperação de conta.
+- [x] Pular explicitamente a janela editorial das 06h00 e preservar a rotina multicanal pausada.
+- [x] Concluir a atualização de governança antes de solicitar autorização para retomar qualquer janela editorial.
+- [x] Consolidar no projeto as permissões, limites de segurança e decisões operacionais vigentes em formato auditável.
+- [x] Manter soluções alternativas restritas a meios legítimos e autorizados, sem contornar CAPTCHA, autenticação ou controles de terceiros.
+- [x] Registrar a exigência de checkpoint após cada conjunto coerente e validado de mudanças do projeto.
+- [x] Restringir as ações do console de governança à identidade proprietária pré-provisionada.
+- [x] Adicionar estados de aprovação, recusa e expiração aos pacotes editoriais sem alterar entregas históricas.
+- [x] Exigir aprovação válida do proprietário antes de permitir a transição de um pacote para publicação.
+- [x] Exibir no console responsivo uma fila de revisão com aprovação e recusa auditáveis por pacote.
+- [x] Cobrir o fluxo de aprovação editorial com testes unitários, tipos, build e verificação visual.
+- [x] Modelar no banco os cinco fatores de recuperação e seus estados, sem persistir segredos em texto claro.
+- [x] Criar a visão de prontidão de recuperação no console exclusivo do proprietário.
+- [x] Restringir a geração de códigos offline e a vinculação de fatores a uma sessão do proprietário reforçada.
+- [x] Emitir códigos offline somente após sessão reforçada válida, revogando o conjunto anterior e persistindo exclusivamente hashes.
+- [x] Manter a recuperação de conta em bloqueio de ações sensíveis até a validação dos fatores exigidos.
+- [x] Concluir a restauração solicitada ao checkpoint f881de88 removendo apenas resíduos locais de migrações posteriores e confirmando a cópia de trabalho limpa.
+- [x] Retomar a preparação interna das divulgações após a restauração, preservando aprovação humana e impedindo publicação externa automática.
+- [ ] Concluir o pacote interno retomado com três imagens reais e vídeo curto real, mantendo-o em rascunho enquanto qualquer entrega estiver pendente; suspenso enquanto a orientação vigente impedir criação de pacote e anexação de mídia.
+- [x] Avaliar uma alternativa pública legítima para gerar somente o vídeo interno pendente, sem login, cobrança, criação de conta ou desvio de controles externos.
+- [x] Avaliar alternativa pública adicional após a sessão anônima da primeira opção não produzir arquivo de vídeo verificável.
+- [x] Avaliar uma alternativa externa legítima para gerar somente o vídeo interno pendente, sem criar conta, abrir login ou publicar conteúdo.
+- [x] Concluir o cadastro autorizado exclusivamente na plataforma de vídeo e gerar o ativo interno de 15 a 30 segundos.
+- [x] Identificar as publicações do Instagram sem legenda, preparar correções e aguardar confirmação específica antes de qualquer edição pública.
+- [x] Salvar checkpoint solicitado antes do desligamento e verificar em modo somente leitura a disponibilidade do GitHub; o conector está disponível, porém desabilitado, sem dados de repositório acessíveis.
+- [x] Manter progresso contínuo em pendências internas seguras, com checkpoints frequentes e sem executar ações externas sensíveis durante o descanso do proprietário.
+- [x] Reiniciar e estabilizar o servidor restaurado; a referência de módulo ausente não reapareceu e os avisos remanescentes são consultas exclusivas do proprietário corretamente bloqueadas na prévia pública.
+- [x] Atualizar a agenda editorial com a chamada autenticada explícita de criação de rascunho e impedir relatório até haver três imagens e vídeo reais; gate interno e testes de bloqueio de publicação validados.
+- [x] Rejeitar no relatório agendado URLs de mídia de demonstração ou fontes não aprovadas, preservando o pacote como rascunho até haver arquivos reais verificáveis.
+- [x] Documentar o protocolo operacional da agenda editorial com criação de rascunho, origem de ativos aprovada e revisão humana obrigatória.
+- [x] Documentar uma matriz comparativa explícita de realocação multicanal, incluindo isolamento, persistência, publicação e critérios de custo.
+- [x] Documentar a comparação entre coleta horária, quatro ciclos diários e coleta por novas evidências com critérios de escolha verificáveis.
+- [x] Definir o fluxo de aprovação educacional de ponta a ponta para conteúdos institucionais baseados em padrões de fraude.
+- [x] Documentar uma comparação explícita de autenticação forte, revogação de dispositivo, prévia temporária e aprovação de curta duração, com critérios de decisão.
+- [x] Ampliar testes internos da central de conteúdos para criação em rascunho, revisão humana, retorno a rascunho e bloqueio de transições após publicação.
+- [x] Cobrir o bloqueio de relatórios editoriais enviados sem identidade autenticada de tarefa agendada.
+- [x] Implementar no banco a separação entre registros de risco restritos, briefs editoriais sanitizados e trabalhos isolados de execução editorial.
+- [x] Restaurar a autenticação privada do proprietário com senha protegida, sessão opaca revogável e desafios Gmail assistidos sem envio automático.
+- [ ] Preparar a próxima janela editorial exclusivamente como rascunho interno, com ativos reais, validação de origem e revisão humana obrigatória; suspenso enquanto a orientação vigente impedir criação de pacote e anexação de mídia.
+- [x] Exibir no console do proprietário a saúde da rotina editorial, incluindo rascunho pendente e ausência de retorno autenticado da última janela.
+- [x] Corrigir a mensagem do console para diferenciar preparação interna ativa de publicação externa bloqueada.
+- [x] Adicionar teste integrado verificável da central autenticada cobrindo criação de pacote, aprovação ou recusa e leitura de estados atualizados com persistência de maior fidelidade.
+- [x] Validar a central autenticada em equivalente de maior fidelidade por renderização isolada do console, cobrindo carregamento, acesso negado e sucesso bloqueado sem mutações, pagamentos ou exposição de dados operacionais.
+- [x] Exibir estado explícito de acesso negado na central de conteúdos, sem confundir erro de autorização com ausência de pacotes ou operação.
+- [x] Alinhar a ação inicial de registro da política à preparação interna ativa, mantendo publicação automática bloqueada.
+- [x] Exibir para conferência humana as três imagens e o vídeo institucional internos ao concluir o bloco atual, sem publicação externa.
+- [x] Manter o vídeo editorial silencioso apenas como ativo interno, sem anexá-lo a publicação inicial nem publicar qualquer conteúdo.
+- [x] Adaptar o vídeo institucional interno com áudio, referência educativa ao KT-Shield 2026 e URL apenas se o domínio pretendido estiver publicado e validado, sem divulgar o ativo.
+- [x] Implementar relatório verificável do teste de estresse por conta, com persistência de escopo, evidências processadas, achados, incertezas e recomendações cautelares; quando não há fonte autorizada, o resultado permanece explicitamente inconclusivo.
+- [ ] Integrar evidências autorizadas de ambiente do cliente ao teste de estresse e validar, em até duas horas, o fluxo completo de coleta, análise explicável, alerta seguro e relatório antes de liberar apresentação comercial de segurança.
+- [x] Exibir no console exclusivo do proprietário o estado da operação de inteligência pública, sem disponibilizar dados restritos, ativar a agenda ou liberar execução editorial.
+- [x] Exibir no console exclusivo do proprietário os blockers técnicos de lançamento comercial, sem disponibilizar comandos de ativação, checkout ou alteração de integrações.
+- [x] Avaliar em modo somente leitura os recursos Cloudflare relevantes para o KT-Shield 2026 e documentar prioridades, pré-requisitos e limites, sem contratar, ativar ou alterar serviços externos.
+- [x] Definir e validar internamente o contrato de evidência autorizada do Teste de Stress, com recibos minimizados e deduplicados, sem iniciar coleta de dados de clientes, alertas externos ou ativação comercial.
+- [x] Alinhar a comunicação pública do Teste de Stress ao estágio de validação do núcleo de inteligência, sem prometer prontidão comercial, detecção ou prevenção.
+- [x] Remover referência residual a plano comercial da rota pública de avaliação controlada, mantendo o Teste de Stress supervisionado e não comercial.
+- [ ] Priorizar a validação de evento real do webhook Meta no domínio atualmente publicado e registrar o resultado sem habilitar cobranças.
+- [x] Preparar a ativação controlada do ciclo público com fontes permitidas, preservar a separação entre inteligência pública e evidências autorizadas de cliente e validar uma execução manual com três fontes, três análises e zero falhas.
+- [x] Confirmar o ciclo horário automático do coletor público após a correção de timeout: cinco execuções recentes retornaram HTTP 200, em 11,8 a 19,1 segundos, e a próxima permanece agendada; o ciclo continua público, não financeiro e sem ações editoriais ou comerciais.
+- [x] Corrigir o timeout do callback horário de inteligência pública, limitando a uma análise A/B por disparo e paralelizando a coleta permitida, sem abrir ações editoriais e comerciais.
+- [x] Adicionar prazos explícitos de seis segundos para cada fonte pública e dezesseis segundos para a análise A/B horária, contendo atrasos sem ampliar coleta, ações editoriais ou comerciais.
+- [x] Registrar retenção integral de vídeos e e-mails não enviados, bloqueando envio, publicação, anexação, encaminhamento e alteração até instrução explícita posterior do proprietário.
+- [x] Exibir os três criativos e o vídeo institucional internos para conferência humana, sem criar pacote, anexar, encaminhar, publicar ou mudar estados operacionais.
+- [x] Corrigir o formato de exibição dos ativos internos retidos para permitir conferência humana por cópias temporárias locais, sem associação editorial, publicação, envio ou alteração de estado.
+- [x] Exigir que todo vídeo futuro do KT-Shield 2026 tenha locução e matéria interativa educativa coerente com o produto, preservando limites de linguagem e retenção interna.
+- [x] Exibir o painel de controle exclusivo do proprietário para conferência, sem executar alterações, aprovações, integrações ou ações externas.
+- [x] Adicionar ao painel do proprietário uma seção protegida de gerenciamento e visualização interna de vídeos interativos, sem publicar, anexar, enviar ou alterar canais externos.
+- [x] Corrigir o fluxo do painel proprietário que não emite desafio por e-mail, rejeita a senha ou não estabelece sessão operacional, preservando os controles de segurança existentes; a senha geral cria sessão privada válida no endpoint real e a pendência remanescente está isolada em SMTP.
+- [x] Aplicar a nova senha fornecida ao acesso privado do proprietário por segredo de ambiente e comparação em tempo constante, sem persistir ou expor seu valor em código, logs ou documentação.
+- [x] Manter a senha geral de contingência do proprietário aceita após futuras trocas da senha comum, limitada ao painel privado e separada da credencial persistida comum.
+- [ ] Configurar um provedor de entrega Gmail diretamente disponível ao aplicativo para que o desafio seja entregue especificamente por e-mail, em vez de somente pelo canal seguro de notificações do proprietário.
+- [ ] Integrar SMTP do Gmail institucional apenas para os códigos de acesso dos dois fatores de e-mail autorizados, sem mensagens comerciais, anexos ou destinatários livres.
+- [x] Impedir que o painel confirme entrega de código quando o SMTP institucional não estiver autenticado, sem enviar notificação substituta ou expor o desafio.
+- [x] Reiniciar e validar o servidor após a correção de autenticação privada: a exportação de prontidão está carregada, o erro de módulo anterior não reapareceu após o último reinício e testes, tipos e build foram aprovados.
+- [x] Verificar localmente que a senha geral do proprietário cria sessão privada válida no endpoint real, sem expor a credencial e sem depender da entrega Gmail.
+- [x] Reforçar o teste integrado de sessão privada para exigir atributos seguros do cookie emitido no endpoint real, sem expor a credencial.
+- [x] Revisar a orientação de acesso da tela privada do proprietário para distinguir senha geral disponível e indisponibilidade transparente do desafio Gmail, sem expor credenciais.
+- [ ] Produzir uma versão interna de maior qualidade visual do vídeo institucional do KT-Shield 2026, sem publicar, anexar, enviar ou alterar a denominação oficial.
+- [ ] Resolver legitimamente a confirmação de segurança exigida pela Meta para acessar o painel de desenvolvedor e disparar o evento real do webhook.
+- [x] Auditar o console proprietário existente e estruturar uma experiência segregada inicial para clientes, sem acesso a governança, dados restritos, pagamentos ou integrações externas.
+- [x] Integrar o acesso ao espaço individual do cliente na navegação pública, mantendo a avaliação cautelosa e sem alterar ofertas, pagamentos ou console proprietário.
+- [x] Preparar a experiência web do proprietário e do cliente para instalação móvel progressiva, preservando segregação de rotas e sem iniciar desenvolvimento nativo.
+- [x] Remover preço, pagamento e chamada de contratação da experiência pública enquanto o lançamento comercial estiver tecnicamente bloqueado.
+- [x] Restaurar a apresentação comercial pública autorizada do KT-Shield 2026, incluindo posicionamento, Showcase e chamadas de contratação, sem habilitar cobrança real ou alterar integrações externas.
+- [x] Restaurar a seção de planos de assinatura Standard, Professional e Advantage com preços e encaminhamento comercial, sem ativar cobrança real ou checkout externo.
+- [x] Restaurar o fluxo visual de seleção de plano, aceite de termos e contratação assistida, mantendo cobrança real, criação de pagamento e ativação automática bloqueadas.
+- [x] Preparar a contratação automática para ativação futura somente após teste real e gates validados, sem executá-la agora.
+- [x] Remover da interface pública qualquer botão ou chamada de cadastro/criação de cliente até a validação do teste real.
+- [x] Simular localmente a seleção de plano, o aceite de termos e o bloqueio de ativação do checkout assistido, sem criar cliente ou pagamento.
+- [x] Consolidar as validações reais ainda necessárias para liberar o cadastro de clientes no fluxo automático.
+- [x] Salvar o estado atual do projeto sem reiniciar o computador ou o ambiente.
+- [x] Testar o conector GitHub em modo somente leitura e apresentar dados obtidos e capacidades, sem alterar repositórios.
+- [ ] Criar repositório privado no GitHub e enviar cópia segura de todos os arquivos atuais do KT-Shield 2026, sem segredos locais.
+- [x] Verificar no código atual a presença das integrações Mercado Pago, Meta, Gmail e rotinas internas, sem alterar serviços ou configurações.
+- [x] Restaurar a frase de impacto aprovada no destaque principal: "Avalie o contexto antes de tomar uma decisão. Descubra o risco antes que ele vire perda.", sem alterar outros elementos.
+- [x] Verificar no arquivo-fonte a posição exata da frase de impacto restaurada e corrigir somente a divergência confirmada pelo proprietário.
+- [x] Restaurar a interface principal conforme imagem aprovada: frase de impacto, frase de apoio, chamadas de teste e indicadores visíveis de status, método e foco.
+- [x] Alinhar a rota pública de contrato ao pré-lançamento supervisionado, removendo linguagem de cobrança e checkout enquanto o lançamento comercial estiver bloqueado.
+- [x] Remover referências residuais a planos e preços comerciais da calculadora pública, mantendo somente cenários neutros e informativos.
+- [x] Remover integralmente a calculadora pública da página inicial, navegação e cobertura de apresentação, preservando o pré-lançamento supervisionado.
+- [x] Reforçar a comunicação pública de pré-lançamento para não sugerir prontidão comercial ou promessa de segurança enquanto os gates de evidência verificável permanecem bloqueados.
+- [ ] Alinhar os indicadores visuais do hero ao pré-lançamento supervisionado, removendo estados que sugiram produto operacional ativo.
+- [ ] Auditar as rotas públicas por referências comerciais residuais incompatíveis com o pré-lançamento supervisionado e corrigir somente as exposições confirmadas.
+- [ ] Alinhar o FAQ público à retenção do Showcase, removendo referências a programa anual, divulgação de produtos ou benefício comercial durante o pré-lançamento.
+- [x] Preparar um dossiê informativo de avaliação de pré-lançamento para uma potencial venda do projeto KT-Shield 2026, distinguindo tecnologia implementada, riscos, bloqueios e condições de negociação.
+- [x] Converter o dossiê de avaliação de pré-lançamento do KT-Shield 2026 em arquivo Word editável, preservando a análise, tabelas, premissas e referências.
+- [ ] Conduzir a janela de preparação de 36 horas com checkpoints por progresso coerente e testes reais apenas quando houver autorização, fonte válida e controles de terceiros satisfeitos.
+- [x] Ao encontrar autenticação, consentimento, controle de terceiro ou gate de lançamento, suspender somente a frente bloqueada e iniciar outra pendência interna segura, sem espera ativa ou tentativa de contorno.

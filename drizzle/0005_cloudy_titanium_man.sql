@@ -1,0 +1,1 @@
+ALTER TABLE `launch_enrollments` ADD `recurringPriceCents` int NOT NULL;

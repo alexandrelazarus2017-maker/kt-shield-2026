@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1280, initial-scale=1.0" />
+  <title>Pagamentos e chargeback</title>
+  <style>
+    *{box-sizing:border-box}
+    /* keep min-height:720px as required */
+    html,body{height:100%;margin:0;padding:0}
+    .slide-container{width:1280px;min-height:720px;background:#0b0b0b;color:#f1eee7;font-family:Arial,Helvetica,sans-serif;border-top:6px solid #b88a22;padding:40px 76px 0}
+    .head{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid #55431f;padding-bottom:12px}
+    .kicker{font-size:13px;letter-spacing:3px;color:#c49a45;text-transform:uppercase}.page{font-size:13px;letter-spacing:2px;color:#77736c}
+    .title{font-size:45px;line-height:1.04;letter-spacing:-1.5px;margin:30px 0 10px}
+    .title .accent{color:#c49a45}
+    .intro{font-size:18px;line-height:1.35;color:#aaa69e;max-width:760px;margin:0 0 16px}
+    .flow{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:4px;border-top:6px solid #b88a22;border-bottom:1px solid #55431f}
+    /* reduced min-height and inner padding to shave vertical space without changing font sizes */
+    .step{min-height:160px;padding:8px 10px 0 0;margin-right:10px;border-right:1px solid #4b3a18;position:relative}
+    .step:last-child{border-right:0;margin-right:0}
+    .step-num{font-size:14px;letter-spacing:2px;color:#c49a45;font-weight:700}
+    .step-title{font-size:21px;line-height:1.08;margin:9px 0 8px;color:#f1eee7}
+    .step-text{font-size:15px;line-height:1.35;color:#aaa69e}
+    .tag{display:inline-block;margin-top:10px;color:#c49a45;font-size:11px;letter-spacing:1.5px;text-transform:uppercase}
+    .bottom{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;padding-top:12px}
+    .bottom h2{font-size:19px;margin:0 0 8px;color:#f1eee7}.bottom p{font-size:15px;line-height:1.38;color:#aaa69e;margin:0}.bottom strong{color:#c49a45}.rule{border-top:1px solid #55431f;padding-top:8px}
+  </style>
+</head>
+<body>
+  <div class="slide-container">
+    <div class="head"><div class="kicker">04 · Pagamentos &amp; disputas</div><div class="page">KT / OFICIALIDADE DO EVENTO</div></div>
+    <h1 class="title">Pagamentos e chargeback precisam de <span class="accent">fonte oficial</span></h1>
+    <p class="intro">O KT-Shield organiza estados e evidências; quem confirma o estado financeiro é o provedor autorizado.</p>
+    <div class="flow">
+      <div class="step"><div class="step-num">01</div><div class="step-title">Verificação de pagamento</div><div class="step-text">Distingue pendente, aprovado, recusado, cancelado, estornado e em disputa.</div><div class="tag">Estado oficial</div></div>
+      <div class="step"><div class="step-num">02</div><div class="step-title">Gestão de chargeback</div><div class="step-text">Correlaciona disputa, aceite, entrega e comunicações para revisão do comerciante.</div><div class="tag">Evidência</div></div>
+      <div class="step"><div class="step-num">03</div><div class="step-title">Assinaturas recorrentes</div><div class="step-text">Controla adesão, ciclos e cancelamento; produção permanece protegida por gates.</div><div class="tag">Bloqueada</div></div>
+      <div class="step"><div class="step-num">04</div><div class="step-title">Webhook seguro</div><div class="step-text">Recebe eventos assinados com HTTPS, HMAC, anti-replay e logs sem segredos.</div><div class="tag">Testado</div></div>
+      <div class="step"><div class="step-num">05</div><div class="step-title">Idempotência</div><div class="step-text">Evita duplicar ativação, estorno, alerta ou registro quando o evento é reenviado.</div><div class="tag">Testado</div></div>
+    </div>
+    <div class="bottom">
+      <div class="rule"><h2>Evidência de sandbox</h2><p>Uma pré-aprovação <strong>pending</strong> foi criada com credencial própria de vendedor de teste e cancelada sem cobrança. A aprovação recorrente <strong>approved</strong> não foi comprovada nesse teste.</p></div>
+      <div class="rule"><h2>Limite operacional</h2><p>Nenhum módulo garante vitória em chargeback, libera cobrança silenciosa ou substitui o provedor, o comerciante, a revisão jurídica e a autorização manual do proprietário.</p></div>
+    </div>
+  </div>
+</body>
+</html>

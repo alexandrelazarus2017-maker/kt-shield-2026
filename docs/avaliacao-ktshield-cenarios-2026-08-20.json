@@ -1,0 +1,37 @@
+{
+  "asOf": "2026-08-20",
+  "currency": "BRL",
+  "method": "replacement_cost_adjusted_for_prelaunch_readiness",
+  "values": [
+    {
+      "name": "Piso de liquidez",
+      "rebuildHours": 1200,
+      "blendedRateBrl": 70,
+      "readinessFactor": 0.65,
+      "documentationAndAssetsBrl": 25000,
+      "replacementCostBrl": 84000,
+      "adjustedTechnologyValueBrl": 54600,
+      "indicativeAssetValueBrl": 79600
+    },
+    {
+      "name": "Faixa negociável",
+      "rebuildHours": 2000,
+      "blendedRateBrl": 85,
+      "readinessFactor": 0.72,
+      "documentationAndAssetsBrl": 35000,
+      "replacementCostBrl": 170000,
+      "adjustedTechnologyValueBrl": 122400,
+      "indicativeAssetValueBrl": 157400
+    },
+    {
+      "name": "Teto estratégico condicionado",
+      "rebuildHours": 3000,
+      "blendedRateBrl": 100,
+      "readinessFactor": 0.8,
+      "documentationAndAssetsBrl": 50000,
+      "replacementCostBrl": 300000,
+      "adjustedTechnologyValueBrl": 240000,
+      "indicativeAssetValueBrl": 290000
+    }
+  ]
+}
