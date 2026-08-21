@@ -250,7 +250,7 @@
 - [x] Consolidar as validações reais ainda necessárias para liberar o cadastro de clientes no fluxo automático.
 - [x] Salvar o estado atual do projeto sem reiniciar o computador ou o ambiente.
 - [x] Testar o conector GitHub em modo somente leitura e apresentar dados obtidos e capacidades, sem alterar repositórios.
-- [ ] Criar repositório privado no GitHub e enviar cópia segura de todos os arquivos atuais do KT-Shield 2026, sem segredos locais.
+- [x] Criar repositório privado no GitHub e enviar cópia segura de todos os arquivos atuais do KT-Shield 2026, sem segredos locais.
 - [x] Verificar no código atual a presença das integrações Mercado Pago, Meta, Gmail e rotinas internas, sem alterar serviços ou configurações.
 - [x] Restaurar a frase de impacto aprovada no destaque principal: "Avalie o contexto antes de tomar uma decisão. Descubra o risco antes que ele vire perda.", sem alterar outros elementos.
 - [x] Verificar no arquivo-fonte a posição exata da frase de impacto restaurada e corrigir somente a divergência confirmada pelo proprietário.
