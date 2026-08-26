@@ -9,7 +9,10 @@ describe("public SEO metadata", () => {
   it("identifies the KingsTech brand and KT-Shield product", () => {
     expect(html).toContain("KingsTech Technology & Security");
     expect(html).toContain("KT-Shield 2026");
-    expect(html).toContain("%VITE_PUBLIC_SITE_ORIGIN%/");
+    expect(html).toContain("https://kingstech-cfufadje.manus.space/");
+    expect(html).not.toContain("%VITE_PUBLIC_SITE_ORIGIN%");
+    expect(html).not.toContain("%VITE_ANALYTICS_ENDPOINT%");
+    expect(html).not.toContain("%VITE_ANALYTICS_WEBSITE_ID%");
   });
 
   it("describes technical positioning without unsupported Meta claims", () => {
