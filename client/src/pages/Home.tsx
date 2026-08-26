@@ -1,6 +1,7 @@
 /* Sentinel Atelier: editorial industrial layout, amber action signal, cyan precision, graphite protection. */
 import { useState } from "react";
 import { ArrowUpRight, Check, ChevronRight, Clock3, Instagram, Linkedin, Mail, MapPin, Menu, MessageCircle, Newspaper, ShieldCheck, Sparkles, X } from "lucide-react";
+import { PLAN_PRICING } from "@shared/billing";
 import { buildContactWhatsAppUrl } from "@shared/contact";
 import { AssistedCheckout } from "@/components/AssistedCheckout";
 
@@ -18,11 +19,24 @@ const CONTACT = {
   threadsUrl: "https://www.threads.net/@kingstech_alexandreis",
 };
 
-const SUBSCRIPTION_PLANS = [
-  { name: "Standard", firstMonth: "R$ 100,00", recurring: "R$ 149,99/mês", summary: "Base para organizar sinais, contexto e prioridades." },
-  { name: "Professional", firstMonth: "R$ 150,00", recurring: "R$ 199,99/mês", summary: "Acompanhamento ampliado para operações em evolução." },
-  { name: "Advantage", firstMonth: "R$ 200,00", recurring: "R$ 249,99/mês", summary: "Estrutura avançada para governança e acompanhamento contínuo." },
-] as const;
+const PLAN_SUMMARIES = {
+  Standard: "Base para organizar sinais, contexto e prioridades.",
+  Professional: "Acompanhamento ampliado para operações em evolução.",
+  Advantage: "Estrutura avançada para governança e acompanhamento contínuo.",
+} as const;
+
+const formatPrice = (cents: number) => new Intl.NumberFormat("pt-BR", {
+  style: "currency",
+  currency: "BRL",
+  minimumFractionDigits: 2,
+}).format(cents / 100);
+
+const SUBSCRIPTION_PLANS = Object.values(PLAN_PRICING).map((plan) => ({
+  name: plan.displayName,
+  firstMonth: formatPrice(plan.firstMonthPriceCents),
+  recurring: `${formatPrice(plan.recurringPriceCents)}/mês`,
+  summary: PLAN_SUMMARIES[plan.displayName],
+}));
 
 const TECH_RADAR = [
   {
